@@ -1,0 +1,321 @@
+{
+  // =========================
+  // 系统设置
+  // =========================
+  "css.validate": false,
+  "debug.javascript.autoAttachFilter": "disabled",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "editor.accessibilitySupport": "off",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "editor.fontFamily": "'InputMono-Regular','JetBrains Mono', 'Fira Code', monospace",
+  "editor.fontLigatures": false,
+  "editor.fontSize": 14,
+  "editor.fontVariations": false,
+  "editor.fontWeight": "normal",
+  "editor.foldingMaximumRegions": 10000,
+  "editor.guides.bracketPairs": "active",
+  "editor.lineHeight": 1.8,
+  "editor.minimap.maxColumn": 60,
+  "editor.renderWhitespace": "none",
+  "editor.rulers": [120],
+  "editor.stickyScroll.enabled": false,
+  "editor.tabSize": 2,
+  "editor.unicodeHighlight.allowedLocales": {
+    "ja": true
+  },
+  "editor.wordSeparators": "`~#!@$%^&*()=+[{]}\\|;:'\",<>/?.",
+  "emmet.includeLanguages": {
+    "editor.formatOnType": "true",
+    "editor.formatOnSave": "true "
+  },
+  "emmet.triggerExpansionOnTab": true,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmPasteNative": false,
+  "files.autoSave": "onFocusChange",
+  "files.eol": "\r\n",
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.openRepositoryInParentFolders": "always",
+  "git.suggestSmartCommit": false,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "less.validate": false,
+  "npm.packageManager": "auto",
+  "scss.validate": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.env.osx": {
+    "FIG_NEW_SESSION": "1"
+  },
+  "terminal.integrated.env.windows": {},
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.lineHeight": 1.2,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "window.confirmSaveUntitledWorkspace": false,
+  "workbench.colorTheme": "Atom One Dark",
+  "workbench.editor.enablePreview": false,
+  "workbench.editorAssociations": {
+    "*.svg": "default"
+  },
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.sideBar.location": "right",
+  "workbench.startupEditor": "none",
+  "workbench.tree.indent": 16,
+  "workbench.trustedDomains.promptInTrustedWorkspace": true,
+
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[svg]": {
+    "editor.defaultFormatter": "jock.svg"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  // =========================
+  // 插件设置
+  // =========================
+
+  "alias-skip.allowedsuffix": ["js", "vue", "jsx", "ts"],
+  "alias-skip.mappings": {
+    "@": "/src" // 默认只有`@`映射，映射到`/src`，你可以添加更多映射，映射路径必须以`/`开头
+    // ...更多映射关系
+  },
+  "better-comments.highlightPlainText": true,
+  "better-comments.multilineComments": true,
+  "better-comments.tags": [
+    {
+      "tag": "!",
+      "color": "#FF2D00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "?",
+      "color": "#3498DB",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "//",
+      "color": "#474747",
+      "strikethrough": true,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "todo",
+      "color": "#FF8C00",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    },
+    {
+      "tag": "*",
+      "color": "#98C379",
+      "strikethrough": false,
+      "underline": false,
+      "backgroundColor": "transparent",
+      "bold": false,
+      "italic": false
+    }
+  ],
+  "chat.editing.confirmEditRequestRemoval": false,
+  "chat.viewSessions.orientation": "stacked",
+  "chatgpt.apiBase": "https://agentrouter.org/v1",
+  "chatgpt.config": {
+    "pepreferred_auth_method": "api_key",
+    "model_provider": "openai-chat-completions"
+  },
+  "codeium.detectProxy": false,
+  "codeium.enableCodeLens": false,
+  "codeium.enableConfig": {
+    "*": true
+  },
+  "console-ninja.featureSet": "Community",
+  "eslint.run": "onSave",
+  "eslint.validate": ["javascript", "javascriptreact", "vue-htML", "vue"],
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "gitlens.views.stashes.files.layout": "list",
+  "hediet.vscode-drawio.resizeImages": null,
+  "html-css-class-completion.enableEmmetSupport": false,
+  // "html-css-class-completion.enableEmmetSupport": true,
+  "html-css-class-completion.enableFindUsage": true,
+  "html-css-class-completion.enableScssFindUsage": true,
+  "juejin_xc.options": {
+    "overList": ["7237343058109399097"]
+  },
+  "leetcode.defaultLanguage": "javascript",
+  "leetcode.endpoint": "leetcode-cn",
+  "leetcode.hint.configWebviewMarkdown": false,
+  "leetcode.workspaceFolder": "/Users/chendiyu/Desktop/code/leetcodeWorkspace",
+  "liveSassCompile.settings.autoprefix": [],
+  "liveSassCompile.settings.formats": [
+    {
+      "format": "expanded",
+      "extensionName": ".css",
+      "savePath": "/css"
+    }
+  ],
+  "liveSassCompile.settings.generateMap": false,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "liveServer.settings.donotVerifyTags": true,
+  "markdownlint.config": {
+    "MD033": false,
+    "MD041": false
+  },
+  "prettier.printWidth": 120,
+  "prettier.useEditorConfig": false,
+  "prisma.showPrismaDataPlatformNotification": false,
+  "svg.completion.emmet": false,
+  "svg.preview.mode": "svg",
+  "tailwindCSS.emmetCompletions": false,
+  "tailwindCSS.suggestions": false,
+  "todo-tree.general.tags": [
+    "TODO", //添加自定义的标签成员,将在下面实现它们的样式
+    "BUG",
+    "tag",
+    "done",
+    "mark",
+    "test",
+    "FIXME"
+  ],
+  "todo-tree.highlights.customHighlight": {
+    //todo 需要做的功能
+    "TODO": {
+      "icon": "alert", //标签样式
+      "background": "#c9c552", //背景色
+      "rulerColour": "#c9c552", //外框颜色
+      "iconColour": "#c9c552" //标签颜色
+    },
+    //bug		必须要修复的BUG
+    "BUG": {
+      "background": "#eb5c5c",
+      "icon": "bug",
+      "rulerColour": "#eb5c5c",
+      "iconColour": "#eb5c5c"
+    },
+    //tag		标签
+    "tag": {
+      "background": "#38b2f4",
+      "icon": "tag",
+      "rulerColour": "#38b2f4",
+      "iconColour": "#38b2f4",
+      "rulerLane": "full"
+    },
+    //done		已完成
+    "done": {
+      "background": "#5eec95",
+      "icon": "check",
+      "rulerColour": "#5eec95",
+      "iconColour": "#5eec95"
+    },
+    //mark     	标记一下
+    "mark:": {
+      "background": "#f90",
+      "icon": "note",
+      "rulerColour": "#f90",
+      "iconColour": "#f90"
+    },
+    //test		测试代码
+    "test": {
+      "background": "#df7be6",
+      "icon": "flame",
+      "rulerColour": "#df7be6",
+      "iconColour": "#df7be6"
+    },
+    //update  	优化升级点
+    // "XXX": {
+    //   "background": "#d65d8e",
+    //   "icon": "versions",
+    //   "rulerColour": "#d65d8e",
+    //   "iconColour": "#d65d8e"
+    // },
+    "FIXME": {
+      "background": "#d65d8e",
+      "icon": "versions",
+      "rulerColour": "#d65d8e",
+      "iconColour": "#d65d8e"
+    }
+  },
+  "todo-tree.highlights.defaultHighlight": {
+    //如果相应变量没赋值就会使用这里的默认值
+    "foreground": "#000000", //字体颜色
+    "background": "#ffff00", //背景色
+    "icon": "check", //标签样式 check 是一个对号的样式
+    "rulerColour": "#ffff00", //边框颜色
+    "type": "tag", //填充色类型  可在TODO TREE 细节页面找到允许的值
+    "iconColour": "#ffff00" //标签颜色
+  },
+  // "todo-tree.highlights.defaultHighlight": {
+  //   "icon": "alert",
+  //   "type": "text",
+  //   "foreground": "#f00",
+  //   "background": "#fff",
+  //   "opacity": 50,
+  //   "iconColour": "#00f"
+  // },
+  // "todo-tree.filtering.excludeGlobs": ["**/node_modules/*/**"],
+  // "todo-tree.highlights.customHighlight": {
+  //   "TODO": {
+  //     "icon": "tasklist",
+  //     "type": "tag-and-comment",
+  //     "background": "#dc7b7b",
+  //     "gutterIcons": true,
+  //     "rulerColour": "#dc7b7b"
+  //   }
+  // },
+  // "todo-tree.general.tagGroups": {
+  //   "FIXME": ["FIXME", "FIXIT", "FIX"]
+  // },
+  // "todo-tree.general.tags": ["BUG", "HACK", "FIXME", "TODO", "ATTEN"],
+  "todo-tree.regex.regex": "((%|#|//|<!--|^\\s*\\*)\\s*($TAGS)|^\\s*- \\[ \\])",
+  "todo-tree.regex.regexCaseSensitive": false,
+  "vsicons.dontShowNewVersionMessage": true,
+  "z-reader.encoding": "gbk",
+  "editor.linkedEditing": true,
+  "window.newWindowProfile": "默认",
+  "cursor.windowSwitcher.sidebarHoverCollapsed": true
+
+  // =========================
+  // 分类不明设置
+  // =========================
+}
